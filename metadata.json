@@ -1,0 +1,6 @@
+{
+  "name": "Volex Islam",
+  "description": "تطبيق Volex Islam — رفيقك اليومي في رحلة الإيمان لقراءة القرآن الكريم والاستماع إليه والأذكار ومواقيت الصلاة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
